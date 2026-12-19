@@ -31,8 +31,8 @@
 
 ### Команды сборки (Windows / MinGW)
 ```bash
-git clone --depth 1 --branch 3.4 https://github.com/external/glfw
-git clone --depth 1 --branch v1.91.5 https://github.com/external/imgui
+git clone --depth 1 --branch 3.4 https://github.com/glfw/glfw.git external/glfw
+git clone --depth 1 --branch v1.91.5 https://github.com/ocornut/imgui.git external/imgui
 
 cmake -B build -G "MinGW Makefiles"
 cmake --build build -j4
