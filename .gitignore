@@ -1,5 +1,7 @@
 build/
+external/
 .vscode/
 *.exe
-external/
+*.log
+*.csv
 imgui.ini
