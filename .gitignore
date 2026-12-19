@@ -1,0 +1,5 @@
+build/
+.vscode/
+*.exe
+external/
+imgui.ini
