@@ -49,4 +49,4 @@ cmake --build build -j4
 
 Не нужно ничего компилировать — скачайте портативный `.exe` файл из раздела релизов и запустите на любом ПК с Windows 10/11 (все библиотеки статически вшиты внутрь):
 
-👉 **[Скачать LogInspector.exe (v1.0.0)](https://github.com)**
+👉 **[Скачать LogInspector.exe (v1.0.0)](https://github.com/NikitaSaifullin/log-inspector/releases/tag/v1.0.0)**
